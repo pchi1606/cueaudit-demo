@@ -1,0 +1,2 @@
+streamlit
+cueaudit==0.1.3
