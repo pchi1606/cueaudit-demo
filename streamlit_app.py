@@ -21,7 +21,7 @@ import streamlit as st
 
 from demo_core import run_sample_audit
 
-TITLE = "cueaudit, item writing flaw flags for multiple choice items"
+TITLE = "cueaudit, flags for flaws in how multiple choice items are written"
 
 INTRO = (
     "cueaudit audits multiple choice benchmark items for item "
@@ -41,8 +41,8 @@ NOTE = (
 
 FOOTER = (
     "cueaudit 0.1.3. Code: "
-    "https://github.com/pchi1606/cueaudit . "
-    "Install: https://pypi.org/project/cueaudit/ "
+    "https://github.com/pchi1606/cueaudit. "
+    "Install: https://pypi.org/project/cueaudit/. "
     "Also live on Hugging Face Spaces: "
     "https://huggingface.co/spaces/prabhuranga/cueaudit"
 )
@@ -58,9 +58,14 @@ def main():
         "Flags on the 12 sample items "
         f"({sum(1 for r in rows if r['flag'] != 'no flags')} flags):"
     )
-    st.dataframe(rows, width="stretch")
+    st.table(rows)
     st.text(counts_text)
-    st.write("Bank level cue statistics:")
+    st.write(
+        "Bank level cue statistics. Key position spread is the "
+        "largest key position share minus the smallest. Longest "
+        "option edge is the longest option key rate minus the "
+        "rate expected by chance with four options, 0.25:"
+    )
     st.text(stats_text)
     st.write(NOTE)
     st.write(FOOTER)
