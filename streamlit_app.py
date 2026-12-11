@@ -8,7 +8,7 @@ values behind it, plus the rule counts and the bank level
 cue statistics.
 
 The flags and the statistics come from the shipped cueaudit
-0.1.3 package, run live. A flag is a prompt to review an
+0.1.4 package, run live. A flag is a prompt to review an
 item, not proof the item is invalid. A flagged item can
 still be a good item.
 
@@ -40,7 +40,7 @@ NOTE = (
 )
 
 FOOTER = (
-    "cueaudit 0.1.3. Code: "
+    "cueaudit 0.1.4. Code: "
     "https://github.com/pchi1606/cueaudit. "
     "Install: https://pypi.org/project/cueaudit/. "
     "Also live on Hugging Face Spaces: "
